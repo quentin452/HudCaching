@@ -1,0 +1,16 @@
+[
+{
+  "modid": "hudcaching",
+  "name": "HUD Caching",
+  "description": "Standalone implementation of HUD caching for improved performance. Renders HUD elements once per multiple frames and reuses the result.",
+  "version": "1.0.0",
+  "mcversion": "1.7.10",
+  "url": "",
+  "updateUrl": "",
+  "authorList": [],
+  "credits": "Based on Angelica's HUD caching implementation by GTNewHorizons team",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

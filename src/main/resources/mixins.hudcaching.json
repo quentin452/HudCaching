@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "fr.iamacat.hudcaching.mixins",
+  "refmap": "mixins.hudcaching.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.7",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "client.MixinEntityRenderer",
+    "client.MixinGuiIngame",
+    "client.MixinGuiIngameAccessor",
+    "client.MixinGuiIngameForge",
+    "client.MixinGuiIngameForgeAccessor",
+    "client.MixinFramebuffer"
+  ],
+  "mixins": [
+  ],
+  "verbose": true
+}
